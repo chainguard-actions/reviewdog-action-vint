@@ -21,6 +21,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.18.0 | [`v1.18.0`](https://github.com/chainguard-actions/reviewdog-action-vint/tree/v1.18.0) | [`7d853f6`](https://github.com/reviewdog/action-vint/commit/7d853f6a655c6940837973e80c2b63fce67c9c8e) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-vint/blob/v1.18.0/HARDENING.md) |
 | v1.19.0 | [`v1.19.0`](https://github.com/chainguard-actions/reviewdog-action-vint/tree/v1.19.0) | [`101f310`](https://github.com/reviewdog/action-vint/commit/101f3104da66cf84d81438957b83e07c530c8ce3) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-vint/blob/v1.19.0/HARDENING.md) |
 | v1.20.0 | [`v1.20.0`](https://github.com/chainguard-actions/reviewdog-action-vint/tree/v1.20.0) | [`2b88e94`](https://github.com/reviewdog/action-vint/commit/2b88e94db40a6876c6b2f51bbc320fd8e979529f) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-vint/blob/v1.20.0/HARDENING.md) |
+| v1.21.0 | [`v1.21.0`](https://github.com/chainguard-actions/reviewdog-action-vint/tree/v1.21.0) | [`7a0c0a5`](https://github.com/reviewdog/action-vint/commit/7a0c0a5bc4bc9baaac65cc6d2fbfbc46aeb71246) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-vint/blob/v1.21.0/HARDENING.md) |
 
 ## Privacy
 
